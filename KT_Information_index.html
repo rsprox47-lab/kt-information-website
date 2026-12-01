@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KT Information</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#f3f6fa;color:#172033}
+header{background:#14532d;color:white;text-align:center;padding:28px 16px}
+main{max-width:680px;margin:24px auto;padding:0 14px}
+section{background:white;padding:22px;border-radius:12px}
+h2{color:#14532d}
+label{display:block;font-weight:bold;margin:14px 0 6px}
+input,textarea{width:100%;padding:11px;border:1px solid #cbd5e1;border-radius:7px;box-sizing:border-box;font:inherit}
+button{width:100%;margin-top:18px;padding:12px;background:#15803d;color:white;border:0;border-radius:7px}
+footer{text-align:center;padding:20px;color:#64748b}
+</style>
+</head>
+<body>
+<header><h1>KT Information</h1><p>ऑनलाइन सेवा और अपॉइंटमेंट सहायता</p></header>
+<main><section>
+<h2>अपॉइंटमेंट के लिए जानकारी</h2>
+<p>अपना नाम, मोबाइल नंबर, पता और काम का विवरण लिखें। यह शुरुआती नमूना है; फॉर्म अभी जमा नहीं होता।</p>
+<form>
+<label for="name">नाम</label><input id="name" name="name" placeholder="पूरा नाम">
+<label for="mobile">मोबाइल नंबर</label><input id="mobile" name="mobile" type="tel" placeholder="मोबाइल नंबर">
+<label for="address">पूरा पता</label><textarea id="address" name="address" rows="3"></textarea>
+<label for="work">कौन-सा काम करवाना है?</label><textarea id="work" name="work" rows="3"></textarea>
+<button type="button" disabled>बुकिंग सुविधा जल्द शुरू होगी</button>
+</form>
+</section></main>
+<footer>© KT Information</footer>
+</body>
+</html>
